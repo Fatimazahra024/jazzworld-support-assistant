@@ -1,0 +1,13 @@
+[
+  {
+    "image_id": "troubleshooting_diagram",
+    "file_path": "troubleshooting_diagram.png",
+    "title": "Roaming connectivity decision guide",
+    "type": "flowchart",
+    "description": "Support flowchart for when mobile internet is not working abroad. Start: mobile internet not working. First check the mobile data and data roaming settings. Then decide: does the phone show a registered network? If NO: select an approved partner network manually; if there is still no service, record NET-01 and escalate. If YES: check the remaining data allowance; if data remains, check the approved APN settings; if it is still failing, record DATA-02 and escalate.",
+    "topics": ["mobile internet not working", "roaming connectivity", "troubleshooting", "escalation"],
+    "keywords": ["no internet", "no data", "registered network", "partner network", "data allowance", "APN settings", "data roaming", "NET-01", "DATA-02", "escalate", "decision guide", "flowchart"],
+    "escalation_codes": ["NET-01", "DATA-02"],
+    "related_documents": ["troubleshooting.txt", "roaming_partner_networks.txt"]
+  }
+]

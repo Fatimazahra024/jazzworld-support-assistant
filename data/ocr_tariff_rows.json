@@ -1,0 +1,41 @@
+{
+  "image": "tariff_table.png",
+  "header": [
+    "Bundle code",
+    "Data",
+    "Validity",
+    "Price (PKR)",
+    "Coverage"
+  ],
+  "rows": [
+    [
+      "RB-5D-2GB",
+      "2 GB",
+      "5 days",
+      "1,850",
+      "UAE"
+    ],
+    [
+      "RB-10D-3GB",
+      "3 GB",
+      "10 days",
+      "3,350",
+      "UAE, Qatar"
+    ],
+    [
+      "RB-21D-8GB",
+      "8 GB",
+      "21 days",
+      "7,250",
+      "Saudi Arabia"
+    ],
+    [
+      "RB-7D-1GB",
+      "1 GB",
+      "7 days",
+      "1,500",
+      "UAE, Saudi Arabia"
+    ]
+  ],
+  "footnote": "Training supplement only. Voice and SMS are excluded."
+}

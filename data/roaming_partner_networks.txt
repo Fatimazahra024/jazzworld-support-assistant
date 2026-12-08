@@ -1,0 +1,5 @@
+The following partner network names are fictional and used exclusively for training. In the United Arab Emirates, including Dubai and Abu Dhabi, supported roaming partners are GulfLink Mobile and Emirates Connect. Customers may select either supported partner when automatic registration fails.
+
+In Saudi Arabia, supported partners are DesertLink Mobile and Kingdom Connect. In Qatar, the supported partner is DohaLink Mobile. In the United Kingdom, the supported partner is BritainLink Mobile.
+
+A supported partner network does not guarantee that a particular subscriber can register successfully. Confirm that the purchased bundle covers the destination, roaming is enabled and the device is configured correctly. If registration still fails, follow the troubleshooting guide and escalate for an authorized account check.

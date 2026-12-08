@@ -1,0 +1,11 @@
+Customers may experience mobile internet problems while travelling even when a roaming bundle is active. Common causes include disabled data roaming, incorrect network selection and exhausted data allowances. Support staff should first ask for the destination, device type and exact bundle code. An active package alone does not prove that the device has connected successfully.
+
+If a customer in Dubai has no mobile internet, first confirm that mobile data and data roaming are enabled in the device settings. On a dual-SIM phone, ensure that the JazzWorld SIM is selected for mobile data. Temporarily enable airplane mode for thirty seconds and then disable it. Wait for the phone to reconnect before testing internet access again.
+
+If automatic network selection fails, open the mobile network settings and search for available operators manually. Select a supported roaming partner from the approved partner list for the destination. If registration fails, try another supported partner network. Return the device to automatic network selection after completing the test if appropriate.
+
+Incorrect access point name settings can prevent a device from establishing a data connection. Compare the device APN configuration with the approved JazzWorld settings supplied through customer support. Do not enter random APN values obtained from unofficial websites. Restart the device after correcting the configuration and test a simple webpage.
+
+When internet access stops after initially working, check whether the roaming data allowance has been exhausted or the bundle has expired. The account portal or an authorized account lookup can establish these facts. A customer using RB-7D-1GB may have consumed the available 1 GB even though the seven-day validity has not ended. Purchasing another bundle should not be recommended until the cause has been checked.
+
+If the device settings, partner network and allowance are correct but connectivity still fails, escalate the issue to technical support. Record the destination, device model, bundle code, error message and troubleshooting steps already attempted. An authorized support representative should verify the account's roaming provisioning and any current network incidents. Do not assert that a network outage exists without verified incident information.
